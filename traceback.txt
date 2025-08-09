@@ -1,0 +1,28 @@
+﻿I'm sorry, but an uncaught exception occurred.
+
+While running game code:
+PermissionError: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso: 'C:\\Users\\Ana Vicky\\AppData\\Roaming/RenPy/LatenciaFinal-1751947423\\persistent'
+
+-- Full Traceback ------------------------------------------------------------
+
+Full traceback:
+  File "D:\Desktop\renpy-8.3.2-sdk\renpy\bootstrap.py", line 359, in bootstrap
+    renpy.main.main()
+  File "D:\Desktop\renpy-8.3.2-sdk\renpy\main.py", line 666, in main
+    renpy.persistent.update(True)
+  File "D:\Desktop\renpy-8.3.2-sdk\renpy\persistent.py", line 434, in update
+    save()
+  File "D:\Desktop\renpy-8.3.2-sdk\renpy\persistent.py", line 456, in save
+    renpy.loadsave.location.save_persistent(compressed)
+  File "D:\Desktop\renpy-8.3.2-sdk\renpy\savelocation.py", line 622, in save_persistent
+    l.save_persistent(data)
+  File "D:\Desktop\renpy-8.3.2-sdk\renpy\savelocation.py", line 430, in save_persistent
+    safe_rename(fn_new, fn)
+  File "D:\Desktop\renpy-8.3.2-sdk\renpy\loadsave.py", line 303, in safe_rename
+    os.unlink(new)
+PermissionError: [WinError 32] El proceso no tiene acceso al archivo porque está siendo utilizado por otro proceso: 'C:\\Users\\Ana Vicky\\AppData\\Roaming/RenPy/LatenciaFinal-1751947423\\persistent'
+
+Windows-10-10.0.22621 AMD64
+Ren'Py 8.3.2.24090902
+Latencia Final 1.0
+Wed Jul  9 00:33:58 2025

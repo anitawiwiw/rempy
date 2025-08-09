@@ -1,0 +1,6 @@
+# Archivos y carpetas a ignorar
+/game/cache/
+/game/saves/
+/log.txt
+*.rpa
+*.rpyc
